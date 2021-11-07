@@ -47,7 +47,7 @@ Mendapatkan reward tiap kali upgrade
 ## Class Diagram
 ![](https://github.com/Ikhsanarya/Chapter8-Muhamad-Ikhsan-Arya-Wibowo/blob/main/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f6578706f72743d766965772669643d316d784a4677775035305a64657841616b6b696872645f6f75705f653332576f68.png)
 ## Activity Diagram
-![](https://github.com/Ikhsanarya/Chapter8-Muhamad-Ikhsan-Arya-Wibowo/blob/main/Blank%20diagram.png)
+![](https://github.com/Ikhsanarya/Chapter8-Muhamad-Ikhsan-Arya-Wibowo/blob/main/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f6578706f72743d766965772669643d314574637953395f50424832737676424535784953347876594a41583666496558.png)
 # Administrative Data
 ## Database
 | Item| Value | Note |
